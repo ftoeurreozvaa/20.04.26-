@@ -1,0 +1,108 @@
+:root {
+    --hlavni-barva: #8b3a3a;
+    --svetla-barva: #fdf6f0;
+    --karta-barva: #ffffff;
+    --karta-radius: 15px;
+    --form-border: #c97b7b;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--svetla-barva);
+}
+
+/* HEADER */
+header {
+    background: var(--hlavni-barva);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* NAV */
+nav {
+    background: #333;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+nav a:hover {
+    background: var(--hlavni-barva);
+}
+
+/* KONTEJNER */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* KARTY */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--karta-barva);
+    border-radius: var(--karta-radius);
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    border-radius: var(--karta-radius);
+}
+
+/* TABULKY */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+/* FORM */
+form input, form select {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 2px solid var(--form-border);
+    border-radius: 8px;
+}
+
+button {
+    background: var(--hlavni-barva);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+}

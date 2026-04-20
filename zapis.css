@@ -1,0 +1,86 @@
+:root {
+    --hlavni-barva: #8b3a3a;
+    --svetla-barva: #fdf6f0;
+    --karta-barva: #ffffff;
+    --karta-radius: 15px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--svetla-barva);
+}
+
+/* HEADER */
+header {
+    background: var(--hlavni-barva);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* KONTEJNER */
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* KARTA */
+.form-card {
+    background: var(--karta-barva);
+    border-radius: var(--karta-radius);
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+input, select {
+    padding: 10px;
+    border: 2px solid var(--hlavni-barva);
+    border-radius: 8px;
+}
+
+.range-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+output {
+    font-weight: bold;
+}
+
+/* BUTTON */
+button {
+    margin-top: 15px;
+    padding: 12px;
+    background: var(--hlavni-barva);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* FOOTER */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

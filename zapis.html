@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<title>Zápis do kurzu</title>
+<link rel="stylesheet" href="zapis.css">
+<link rel="icon" type="image/png" href="favicon.jpg">
+</head>
+
+<body>
+
+<header>
+<h1>Škola paličkování U Krajky</h1>
+<p>Školní web – přihláška do kurzu</p>
+</header>
+
+<main class="container">
+
+<h2>Přihláška do kurzu</h2>
+
+<div class="form-card">
+
+<form action="https://formsubmit.co/tvoje@email.cz" method="POST">
+
+<label>Jméno a příjmení</label>
+<input type="text" name="jmeno" required>
+
+<label>E-mail</label>
+<input type="email" id="email" required>
+
+<label>Potvrzení e-mailu</label>
+<input type="email" id="email2" required>
+
+<label>Telefon</label>
+<input type="tel" name="telefon">
+
+<label>Výběr kurzu</label>
+<select name="kurz">
+<option>Základy paličkování</option>
+<option>Tradiční vzory</option>
+<option>Šperky z krajky</option>
+<option>Vánoční ozdoby</option>
+</select>
+
+<label>Zkušenosti (v týdnech)</label>
+<div class="range-container">
+<input type="range" min="0" max="52" value="0" oninput="this.nextElementSibling.value = this.value">
+<output>0</output>
+</div>
+
+<label>Preferovaný termín</label>
+<select name="termin">
+<option>Jaro</option>
+<option>Léto</option>
+<option>Podzim</option>
+<option>Zima</option>
+</select>
+
+<label>Rodné číslo</label>
+<input type="text" name="rc" pattern="[0-9]{6}/[0-9]{4}" placeholder="123456/7890" required>
+
+<label>Obrázek oblíbeného podvinku</label>
+<input type="file" name="soubor">
+
+<button type="submit">Odeslat přihlášku</button>
+
+</form>
+
+</div>
+
+</main>
+
+<footer>
+<p>Školní projekt 2026</p>
+</footer>
+
+<script>
+document.querySelector("form").addEventListener("submit", function(e) {
+    let email1 = document.getElementById("email").value;
+    let email2 = document.getElementById("email2").value;
+
+    if (email1 !== email2) {
+        alert("E-maily se neshodují!");
+        e.preventDefault();
+    }
+});
+</script>
+
+</body>
+</html>
